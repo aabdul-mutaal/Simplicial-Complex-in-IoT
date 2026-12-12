@@ -7,5 +7,5 @@
 
 ## Repository Contents
 * **[`Simplicial_Complex_in_IoT.pdf`](./Simplicial_Complex_in_IoT.pdf)** — Full 10-page research report detailing the 2-simplicial complex formulation, Hodge Laplacians, 12-model benchmark across 10 real-world IoT and high-temporal-inertia datasets, and Pareto tradeoff analysis.
-* **[`Temporal_Simplicial_Anomaly_Detection.ipynb`](./Temporal_Simplicial_Anomaly_Detection.ipynb)** — Reproducible PyTorch / `TopoNetX` / `TopoModelX` implementation running all 10 datasets, leakage-free scaling, model training, and evaluation metrics.
+* **[`Simplicial_Complex_in_IoT.ipynb`](./Simplicial_Complex_in_IoT.ipynb)** — Reproducible PyTorch / `TopoNetX` / `TopoModelX` implementation running all 10 datasets, leakage-free scaling, model training, and evaluation metrics.
 * **[`main.tex`](./main.tex)** — Complete self-contained LaTeX source code with native `TikZ` and `pgfplots` vector figures.
