@@ -1,2 +1,11 @@
-# Simplicial-Complex-in-IoT
-Temporal Simplicial Neural Network (TSNN) for anomaly detection in IoT and high-temporal-inertia systems. Lifts multivariate time series into 2D simplicial complexes over sliding windows and benchmarks 12 models (TSNN, MPSN, SCNN, SCCNN, TGN, EvolveGCN, GCN, GAT, XGBoost, RF) across 10 real-world datasets using PyTorch, TopoNetX, and TopoModelX.
+# Temporal Simplicial Complexes for Anomaly Detection in IoT and High-Temporal-Inertia Systems
+
+**Authors:** Abdul Mutaal (`amutaa1@lsu.edu`), David Zhong (`dzhong1@lsu.edu`)  
+**Institution:** Division of Computer Science and Engineering, Louisiana State University
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<YOUR_GITHUB_USERNAME>/temporal-simplicial-iot-anomaly-detection/blob/main/Temporal_Simplicial_Anomaly_Detection.ipynb)
+
+## Repository Contents
+* **[`Simplicial_Complex_in_IoT.pdf`](./Simplicial_Complex_in_IoT.pdf)** — Full 10-page research report detailing the 2-simplicial complex formulation, Hodge Laplacians, 12-model benchmark across 10 real-world IoT and high-temporal-inertia datasets, and Pareto tradeoff analysis.
+* **[`Temporal_Simplicial_Anomaly_Detection.ipynb`](./Temporal_Simplicial_Anomaly_Detection.ipynb)** — Reproducible PyTorch / `TopoNetX` / `TopoModelX` implementation running all 10 datasets, leakage-free scaling, model training, and evaluation metrics.
+* **[`main.tex`](./main.tex)** — Complete self-contained LaTeX source code with native `TikZ` and `pgfplots` vector figures.
